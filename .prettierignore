@@ -1,0 +1,9 @@
+.next
+node_modules
+out
+build
+dist
+.agents
+*.config.js
+*.config.mjs
+package-lock.json

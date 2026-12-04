@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>Amarjeet Education Society Campus ERP</title>
+  <rect width="64" height="64" rx="14" fill="#1d4ed8"/>
+  <path d="M12 25 32 13l20 12-20 12-20-12Z" fill="#fff"/>
+  <path d="M20 32v10c7 6 17 6 24 0V32l-12 7-12-7Z" fill="#dbeafe"/>
+  <path d="M52 27v13" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="52" cy="44" r="3" fill="#fff"/>
+</svg>

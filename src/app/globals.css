@@ -1,0 +1,441 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Shared campus portal foundation: warm paper, ink, and one institutional blue. */
+@layer base {
+  html {
+    background: #f5f4f0;
+    color: #202421;
+  }
+
+  body {
+    background-color: #f5f4f0;
+    color: #202421;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-feature-settings: "ss01" on;
+  }
+
+  ::selection {
+    background: #dce7e4;
+    color: #173b34;
+  }
+}
+
+.admin-dashboard,
+.auth-login {
+  --admin-accent: #315e53;
+  --admin-accent-strong: #244b42;
+  --auth-accent: #315e53;
+  --auth-accent-strong: #244b42;
+}
+
+@layer base {
+  :root {
+    /* Brand Colors */
+    --color-brand-50: #eff6ff;
+    --color-brand-100: #dbeafe;
+    --color-brand-200: #bfdbfe;
+    --color-brand-300: #93c5fd;
+    --color-brand-400: #60a5fa;
+    --color-brand-500: #3b82f6;
+    --color-brand-600: #2563eb;
+    --color-brand-700: #1d4ed8;
+    --color-brand-800: #1e40af;
+    --color-brand-900: #1e3a8a;
+    --color-brand-950: #172554;
+
+    /* Success */
+    --color-success-50: #f0fdf4;
+    --color-success-500: #22c55e;
+    --color-success-600: #16a34a;
+    --color-success-700: #15803d;
+
+    /* Warning */
+    --color-warning-50: #fffbeb;
+    --color-warning-500: #f59e0b;
+    --color-warning-600: #d97706;
+    --color-warning-700: #b45309;
+
+    /* Error */
+    --color-error-50: #fef2f2;
+    --color-error-500: #ef4444;
+    --color-error-600: #dc2626;
+    --color-error-700: #b91c1c;
+
+    /* Info */
+    --color-info-50: #ecfeff;
+    --color-info-500: #06b6d4;
+    --color-info-600: #0891b2;
+
+    /* Neutral */
+    --color-neutral-0: #ffffff;
+    --color-neutral-50: #fafafa;
+    --color-neutral-100: #f5f5f5;
+    --color-neutral-200: #e5e5e5;
+    --color-neutral-300: #d4d4d4;
+    --color-neutral-400: #a3a3a3;
+    --color-neutral-500: #737373;
+    --color-neutral-600: #525252;
+    --color-neutral-700: #404040;
+    --color-neutral-800: #262626;
+    --color-neutral-900: #171717;
+    --color-neutral-950: #0a0a0a;
+
+    /* Semantic Colors - Light Mode */
+    --color-bg-primary: var(--color-neutral-0);
+    --color-bg-secondary: var(--color-neutral-50);
+    --color-bg-tertiary: var(--color-neutral-100);
+    --color-bg-brand: var(--color-brand-50);
+    --color-bg-success: var(--color-success-50);
+    --color-bg-warning: var(--color-warning-50);
+    --color-bg-error: var(--color-error-50);
+    --color-bg-info: var(--color-info-50);
+
+    --color-text-primary: var(--color-neutral-900);
+    --color-text-secondary: var(--color-neutral-600);
+    --color-text-tertiary: var(--color-neutral-400);
+    --color-text-inverse: var(--color-neutral-0);
+    --color-text-brand: var(--color-brand-700);
+    --color-text-success: var(--color-success-700);
+    --color-text-warning: var(--color-warning-700);
+    --color-text-error: var(--color-error-700);
+
+    --color-border-light: var(--color-neutral-200);
+    --color-border-medium: var(--color-neutral-300);
+    --color-border-brand: var(--color-brand-300);
+    --color-border-focus: var(--color-brand-500);
+    --color-border-error: var(--color-error-500);
+
+    --color-btn-primary-bg: var(--color-brand-600);
+    --color-btn-primary-hover: var(--color-brand-700);
+    --color-btn-primary-text: var(--color-neutral-0);
+    --color-btn-secondary-bg: var(--color-neutral-100);
+    --color-btn-secondary-hover: var(--color-neutral-200);
+    --color-btn-secondary-text: var(--color-neutral-900);
+    --color-btn-ghost-hover: var(--color-neutral-100);
+    --color-btn-danger-bg: var(--color-error-600);
+    --color-btn-danger-hover: var(--color-error-700);
+
+    --color-badge-active-bg: var(--color-success-50);
+    --color-badge-active-text: var(--color-success-700);
+    --color-badge-pending-bg: var(--color-warning-50);
+    --color-badge-pending-text: var(--color-warning-700);
+    --color-badge-inactive-bg: var(--color-neutral-100);
+    --color-badge-inactive-text: var(--color-neutral-600);
+    --color-badge-danger-bg: var(--color-error-50);
+    --color-badge-danger-text: var(--color-error-700);
+
+    /* Stakeholder Role Accents from Figma (Canvas 229:1146) */
+    --color-role-student: #8963f4;
+    --color-role-student-bg: rgba(137, 99, 244, 0.1);
+    --color-role-teacher: #cc6069;
+    --color-role-teacher-bg: rgba(204, 96, 105, 0.1);
+    --color-role-parent: #4abdac;
+    --color-role-parent-bg: rgba(74, 189, 172, 0.1);
+    --color-role-admin: #4d69bd;
+    --color-role-admin-bg: rgba(77, 105, 189, 0.1);
+    --color-role-warden: #2563eb;
+    --color-role-warden-bg: rgba(37, 99, 235, 0.1);
+    --color-role-gate: #dc2626;
+    --color-role-gate-bg: rgba(220, 38, 38, 0.1);
+
+    /* Shadows */
+    --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+
+    /* Radius */
+    --radius-xs: 2px;
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-full: 9999px;
+  }
+
+  .dark {
+    /* Semantic Colors - Dark Mode */
+    --color-bg-primary: var(--color-neutral-950);
+    --color-bg-secondary: var(--color-neutral-900);
+    --color-bg-tertiary: var(--color-neutral-800);
+    --color-bg-brand: var(--color-brand-950);
+    --color-bg-success: rgba(34, 197, 94, 0.15);
+    --color-bg-warning: rgba(245, 158, 11, 0.15);
+    --color-bg-error: rgba(239, 68, 68, 0.15);
+    --color-bg-info: rgba(6, 182, 212, 0.15);
+
+    --color-text-primary: var(--color-neutral-50);
+    --color-text-secondary: var(--color-neutral-400);
+    --color-text-tertiary: var(--color-neutral-500);
+    --color-text-inverse: var(--color-neutral-950);
+    --color-text-brand: var(--color-brand-400);
+    --color-text-success: var(--color-success-400);
+    --color-text-warning: var(--color-warning-400);
+    --color-text-error: var(--color-error-400);
+
+    --color-border-light: var(--color-neutral-800);
+    --color-border-medium: var(--color-neutral-700);
+    --color-border-brand: var(--color-brand-800);
+    --color-border-focus: var(--color-brand-400);
+    --color-border-error: var(--color-error-500);
+
+    --color-btn-primary-bg: var(--color-brand-500);
+    --color-btn-primary-hover: var(--color-brand-400);
+    --color-btn-secondary-bg: var(--color-neutral-800);
+    --color-btn-secondary-hover: var(--color-neutral-700);
+    --color-btn-ghost-hover: var(--color-neutral-800);
+    --color-btn-danger-bg: var(--color-error-500);
+    --color-btn-danger-hover: var(--color-error-400);
+
+    --color-badge-active-bg: rgba(34, 197, 94, 0.2);
+    --color-badge-pending-bg: rgba(245, 158, 11, 0.2);
+    --color-badge-inactive-bg: var(--color-neutral-800);
+    --color-badge-danger-bg: rgba(239, 68, 68, 0.2);
+
+    /* Dark Mode Role Accents */
+    --color-role-student-bg: rgba(137, 99, 244, 0.2);
+    --color-role-teacher-bg: rgba(204, 96, 105, 0.2);
+    --color-role-parent-bg: rgba(74, 189, 172, 0.2);
+    --color-role-admin-bg: rgba(77, 105, 189, 0.2);
+    --color-role-warden-bg: rgba(37, 99, 235, 0.2);
+    --color-role-gate-bg: rgba(220, 38, 38, 0.2);
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border-light);
+  }
+
+  :where(a, button, input, select, textarea, [role='button'], [role='menuitem'], [tabindex='0']):focus-visible {
+    outline: 3px solid var(--color-border-focus);
+    outline-offset: 2px;
+  }
+
+  body {
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-primary);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .scrollbar-hide {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer components {
+  .skip-link {
+    @apply fixed left-4 top-4 z-[100] -translate-y-20 rounded-md bg-brand-700 px-4 py-2 text-sm font-semibold text-white shadow-lg transition-transform focus:translate-y-0 focus:outline-none focus:ring-2 focus:ring-brand-300 focus:ring-offset-2 focus:ring-offset-white dark:focus:ring-offset-neutral-950;
+  }
+
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 focus:ring-offset-white dark:focus:ring-offset-neutral-950;
+  }
+  .transition-fast {
+    @apply transition-all duration-100 ease-out;
+  }
+  .transition-normal {
+    @apply transition-all duration-200 ease-in-out;
+  }
+  .animate-scan-line {
+    animation: scan-line 2s ease-in-out infinite;
+  }
+}
+
+@media (forced-colors: active) {
+  :where(a, button, input, select, textarea, [role='button'], [role='menuitem'], [tabindex='0']):focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
+
+  :where(button, input, select, textarea) {
+    border: 1px solid ButtonText;
+  }
+}
+
+/* Admin dashboard: quiet institutional chrome with deliberate status colour. */
+.admin-dashboard {
+  --admin-accent: #2563eb;
+  --admin-accent-strong: #1d4ed8;
+  --admin-accent-soft: #eff6ff;
+}
+
+.admin-dashboard .rounded-2xl {
+  border-radius: 0.75rem;
+}
+
+.admin-dashboard .shadow-sm {
+  box-shadow: 0 1px 2px rgb(15 23 42 / 0.06);
+}
+
+.admin-dashboard .hover\\:shadow-md:hover,
+.admin-dashboard .hover\\:shadow-lg:hover {
+  box-shadow: 0 6px 18px rgb(15 23 42 / 0.08);
+}
+
+.admin-dashboard .hover\\:-translate-y-0\\.5:hover,
+.admin-dashboard .hover\\:-translate-y-1:hover,
+.admin-dashboard .group:hover .group-hover\\:scale-105,
+.admin-dashboard .group:hover .group-hover\\:scale-110 {
+  transform: none;
+}
+
+.admin-dashboard .bg-neutral-900 {
+  background-color: var(--admin-accent-strong);
+}
+
+.admin-dashboard .hover\\:bg-neutral-700:hover {
+  background-color: #1e40af;
+}
+
+.admin-dashboard .text-neutral-700 {
+  color: #334155;
+}
+
+/* Application-wide contrast floor for muted metadata and line icons. */
+:where(.text-neutral-400, .dark\\:text-neutral-400) {
+  color: #64748b;
+}
+
+:where(svg.text-neutral-300, svg.text-neutral-400, svg.text-brand-300, svg.text-blue-300, svg.text-slate-300, svg.text-gray-300) {
+  color: #475569;
+  opacity: 1;
+}
+
+/* Light surfaces need a perceptible edge and readable compact labels. */
+:where(.border-neutral-200\/50, .border-neutral-200\/60, .border-neutral-200\/70, .border-neutral-200\/80, .border-neutral-200\/90, .border-neutral-200, .border-gray-100, .border-gray-200) {
+  border-color: #d1d5db;
+}
+
+:where(.text-brand-300, .text-blue-200, .text-blue-300, .text-slate-300, .text-gray-300) {
+  color: #52647a;
+}
+
+:where(.bg-neutral-50, .bg-neutral-100, .bg-gray-50) {
+  border-color: #d1d5db;
+}
+
+:where(.rounded-full.border, .rounded-md.border, .rounded-lg.border, .rounded-xl.border, .rounded-2xl.border) {
+  border-color: #d1d5db;
+}
+
+.admin-dashboard .group:hover .group-hover\\:text-neutral-700 {
+  color: var(--admin-accent-strong);
+}
+
+.admin-dashboard .group:hover .group-hover\\:underline {
+  text-decoration-color: var(--admin-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.admin-dashboard [class*="transition-all"] {
+  transition-property: border-color, box-shadow, background-color, color;
+}
+
+@media (prefers-color-scheme: dark) {
+  .admin-dashboard {
+    --admin-accent: #60a5fa;
+    --admin-accent-strong: #2563eb;
+    --admin-accent-soft: #172554;
+  }
+
+  .admin-dashboard .text-neutral-700 {
+    color: #cbd5e1;
+  }
+}
+
+/* Login keeps the same restrained surfaces and brand accent as the role dashboards. */
+.auth-login {
+  --auth-accent: #2563eb;
+  --auth-accent-strong: #1d4ed8;
+}
+
+.auth-login .bg-neutral-900 {
+  background-color: var(--auth-accent-strong);
+}
+
+.auth-login .hover\\:bg-neutral-800:hover {
+  background-color: #1e40af;
+}
+
+.auth-login .rounded-2xl {
+  border-radius: 0.75rem;
+}
+
+.auth-login .shadow-sm {
+  box-shadow: 0 1px 2px rgb(15 23 42 / 0.06);
+}
+
+.auth-login .hover\\:-translate-y-0\\.5:hover,
+.auth-login .group:hover .group-hover\\:scale-105,
+.auth-login .group:hover .group-hover\\:translate-x-1 {
+  transform: none;
+}
+
+.auth-login .focus\\:ring-neutral-900:focus {
+  --tw-ring-color: var(--auth-accent);
+}
+
+@keyframes scan-line {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+
+/* Contrast corrections shared by cards, badges, icons and separators. */
+.admin-dashboard :where(.text-neutral-300, .text-neutral-400, .text-brand-300, .text-blue-200, .text-blue-300, .text-slate-300, .text-gray-300) {
+  color: #52647a !important;
+}
+
+.admin-dashboard :where(.text-neutral-700, .dark\\:text-neutral-300) {
+  color: #334155 !important;
+}
+
+.admin-dashboard :where(svg) {
+  opacity: 1 !important;
+}
+
+.admin-dashboard :where(.bg-neutral-100, .bg-neutral-50) svg {
+  color: #475569 !important;
+}
+
+.admin-dashboard :where(.border-neutral-100, .border-neutral-200) {
+  border-color: #d1d5db !important;
+}
+
+.admin-dashboard [class*="border-neutral-200/"] {
+  border-color: #d1d5db !important;
+}
